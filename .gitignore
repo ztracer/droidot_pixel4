@@ -1,0 +1,32 @@
+fuzz_check
+log.txt
+__pycache__/
+target_APK/*
+!target_APK/.gitkeep
+.idea
+latest.csv
+latest.csv.gz
+node_modules/
+package.json
+package-lock.json
+static_analysis/*.log
+fuzzing/*.log
+harness/*.log
+library_data.json
+testfile*
+venv
+
+# 新增的生成文件和临时文件
+*.log
+*.apk
+*.tar.gz
+*.so
+harness/cpp/*.so
+emulator/*.tar.gz
+
+# 您的文档文件（如果希望包含可以删除这些行）
+# attempt1.md
+# fuzzLog1.md
+# testing.log
+# parse_static.log
+# preprocessor.log
